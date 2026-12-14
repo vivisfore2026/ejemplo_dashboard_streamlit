@@ -9,7 +9,7 @@ import plotly.express as px
 
 # ---------------------------------------------------------------- configuración
 DEPARTAMENTO = "Cundinamarca"
-ARCHIVO = "datos/V2_saber11_cundinamarca_limpio.csv"
+ARCHIVO = "V2_saber11_cundinamarca_limpio.csv"
 PERIODO = "2022-2"
 
 st.set_page_config(page_title=f"Saber 11 · {DEPARTAMENTO}", page_icon="📊", layout="wide")
